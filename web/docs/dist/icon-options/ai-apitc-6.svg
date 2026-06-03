@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">AI.APITC.XYZ icon option 6</title>
+  <desc id="desc">APITC AI gateway icon with inbound and outbound arrows.</desc>
+  <defs>
+    <linearGradient id="accent" x1="10" y1="12" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee" />
+      <stop offset="1" stop-color="#16a34a" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="13" fill="#0b1220" />
+  <rect x="18" y="13" width="28" height="38" rx="8" fill="#111827" stroke="url(#accent)" stroke-width="3" />
+  <path d="M25 38 31 21h4l6 17h-4l-1-3.3h-6.2l-1 3.3H25Zm5-7.1h4.8L32.5 24 30 30.9Z" fill="#f8fafc" />
+  <path d="M43 21v17h-3.5V21H43Z" fill="#f8fafc" />
+  <path d="M8 25h13l-4-4M21 25l-4 4M56 39H43l4-4M43 39l4 4" fill="none" stroke="url(#accent)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="8" cy="25" r="3" fill="#38bdf8" />
+  <circle cx="56" cy="39" r="3" fill="#22c55e" />
+</svg>

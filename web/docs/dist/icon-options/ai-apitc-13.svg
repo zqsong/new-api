@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">AI.APITC.XYZ ATC icon option 13</title>
+  <desc id="desc">Minimal ATC product icon with split color panels.</desc>
+  <rect width="64" height="64" rx="15" fill="#f8fafc" />
+  <path d="M8 16a8 8 0 0 1 8-8h32a8 8 0 0 1 8 8v10H8V16Z" fill="#111827" />
+  <path d="M8 26h48v22a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8V26Z" fill="#e0f2fe" />
+  <path d="M14 43h8l5-10 5 10h8M27 33v16M42 33h8M46 33v16M42 49h8" fill="none" stroke="#111827" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M15 17h12M37 17h12" stroke="#67e8f9" stroke-width="3" stroke-linecap="round" />
+  <circle cx="32" cy="17" r="3" fill="#34d399" />
+</svg>

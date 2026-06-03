@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">AI.APITC.XYZ icon option 1</title>
+  <desc id="desc">Dark AI monogram with cyan and green circuit accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f172a" />
+      <stop offset="0.55" stop-color="#111827" />
+      <stop offset="1" stop-color="#042f2e" />
+    </linearGradient>
+    <linearGradient id="accent" x1="12" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67e8f9" />
+      <stop offset="1" stop-color="#22c55e" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)" />
+  <path d="M18 48 29 16h7l11 32h-7l-2.1-6.8H27.2L25 48h-7Zm11-13.6h8.8L33.5 20.8 29 34.4Z" fill="#f8fafc" />
+  <path d="M48 16v32h-6V16h6Z" fill="#f8fafc" />
+  <path d="M13 17h8M15 50h10M15 50v-9M49 14H39M49 14v9M50 51h-8" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="12" cy="17" r="3" fill="#67e8f9" />
+  <circle cx="52" cy="51" r="3" fill="#22c55e" />
+</svg>

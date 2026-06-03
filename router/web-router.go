@@ -19,9 +19,12 @@ type ThemeAssets struct {
 	DefaultIndexPage []byte
 	ClassicBuildFS   embed.FS
 	ClassicIndexPage []byte
+	DocsBuildFS      embed.FS
 }
 
 func SetWebRouter(router *gin.Engine, assets ThemeAssets) {
+	SetDocsRouter(router, assets.DocsBuildFS, "web/docs/dist")
+
 	defaultFS := common.EmbedFolder(assets.DefaultBuildFS, "web/default/dist")
 	classicFS := common.EmbedFolder(assets.ClassicBuildFS, "web/classic/dist")
 	themeFS := common.NewThemeAwareFS(defaultFS, classicFS)

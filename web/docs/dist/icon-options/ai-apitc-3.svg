@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">AI.APITC.XYZ icon option 3</title>
+  <desc id="desc">Clean AI gateway mark with a compact signal corner.</desc>
+  <defs>
+    <linearGradient id="card" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fafc" />
+      <stop offset="1" stop-color="#dbeafe" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#card)" />
+  <rect x="7" y="7" width="50" height="50" rx="10" fill="none" stroke="#0f172a" stroke-width="3" />
+  <path d="M16 46 28 17h6l12 29h-7l-2-5.6H26.3L24.2 46H16Zm12.4-11.8h6.9L32 24.4l-3.6 9.8Z" fill="#0f172a" />
+  <path d="M50 17v29h-6V17h6Z" fill="#0f172a" />
+  <path d="M47 10c4.8 1.2 7.8 4.2 9 9M47 16c1.7.6 2.8 1.7 3.4 3.4" fill="none" stroke="#0891b2" stroke-width="3" stroke-linecap="round" />
+  <circle cx="52" cy="52" r="4" fill="#14b8a6" />
+</svg>

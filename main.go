@@ -47,6 +47,9 @@ var classicBuildFS embed.FS
 //go:embed web/classic/dist/index.html
 var classicIndexPage []byte
 
+//go:embed web/docs/dist
+var docsBuildFS embed.FS
+
 func main() {
 	startTime := time.Now()
 
@@ -195,6 +198,7 @@ func main() {
 		DefaultIndexPage: indexPage,
 		ClassicBuildFS:   classicBuildFS,
 		ClassicIndexPage: classicIndexPage,
+		DocsBuildFS:      docsBuildFS,
 	})
 	var port = os.Getenv("PORT")
 	if port == "" {

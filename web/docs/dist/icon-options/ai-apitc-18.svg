@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">AI.APITC.XYZ ATC icon option 18</title>
+  <desc id="desc">Minimal outlined ATC mark.</desc>
+  <rect width="64" height="64" rx="14" fill="#f8fafc" />
+  <rect x="9" y="9" width="46" height="46" rx="11" fill="none" stroke="#111827" stroke-width="4" />
+  <text x="32" y="38" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="18" font-weight="900" letter-spacing="0" fill="#111827">ATC</text>
+  <path d="M15 21h34M15 43h34" stroke="#111827" stroke-width="3" stroke-linecap="round" />
+</svg>
